@@ -6,7 +6,11 @@ Unfortunately due to some fees shenanigans, I have been left in the unfun situat
 
 * OOP in semester 1 is Tuesdays 10-11 and 3-5, and Thursdays 9-10;
 * There is two CA's per semester, two projects and two tests.
-* [Project 1](https://github.com/silverlunasen-cmyk/L8-Y2-OOP-ICA2-MICHAEL_FLANAGAN/tree/main) is a solo project, Project 2 is a Group Project;
+## Non-Test CA's
+| Project | Type |
+|---|---|
+| [Project 1](https://github.com/silverlunasen-cmyk/L8-Y2-OOP-ICA2-MICHAEL_FLANAGAN/tree/main) | Solo Project |
+| Project 2 | Group Project |
 
 
 ## Arrays Notes

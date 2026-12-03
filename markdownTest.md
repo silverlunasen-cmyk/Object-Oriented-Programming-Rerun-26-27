@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     direction LR
 
@@ -126,3 +127,4 @@ classDiagram
 
     BugReport ..|> Escalatable
     Incident ..|> Escalatable
+```
